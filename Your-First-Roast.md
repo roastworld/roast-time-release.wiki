@@ -1,5 +1,3 @@
-# Welcome
-
 If this is your first time roasting with us, you will be welcomed with a screen such as this:
 
 [[https://github.com/roastworld/roast-time-release/blob/master/wiki/Screen Shot 2561-04-16 at 10.00.20.png]]
