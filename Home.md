@@ -5,7 +5,7 @@ Roast Time (RT) is a cross platform (OSX, Linux, and Windows) roasting applicati
 - Linux (AppImage, arch=x64)
 
 # Getting Started
-To install Roast Time, go to [https://github.com/roastworld/roast-time-release/releases](here) and download the latest release for your platform.
+To install Roast Time, go to [here](https://github.com/roastworld/roast-time-release/releases) and download the latest release for your platform.
 
 Once the download has completed, follow the process to install the software on your platform and open the app! 
 
